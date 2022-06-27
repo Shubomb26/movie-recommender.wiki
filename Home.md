@@ -7,5 +7,6 @@ here is the preview of this project 👍
 
 user can search anything like movie name , characters name or by Director so it will suggest related movies for that search 
 
-![Screenshot (53)](https://user-images.githubusercontent.com/96885144/175955671-3ea76140-a006-4059-9cad-45603c09006e.png)
-# # ## ### ## ## ## ## ## ## ## ## ## ## ## ## 
+![Screenshot (54)](https://user-images.githubusercontent.com/96885144/175956892-7b5dde87-8d54-4638-a4d1-04660c42e921.png)
+
+ 
